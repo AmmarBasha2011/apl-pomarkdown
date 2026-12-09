@@ -1,20 +1,20 @@
 {
-  "name": "pomarkdown",
-  "package": "pomarkdown",
-  "version": "1.0.0",
-  "title": "مكتبة pomarkdown — مكتبة pomarkdown للغة APL للغة APL",
-  "description": "مكتبة pomarkdown للغة APL. كلمات عربية للغة APL تلف حزمة pomarkdown.",
-  "entry": "pomarkdown_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pomarkdown"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pomarkdown"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pomarkdown"
+ "name": "pomarkdown",
+ "package": "pomarkdown",
+ "version": "1.0.0",
+ "title": "مكتبة pomarkdown للغة APL",
+ "description": "مكتبة pomarkdown للغة APL. كلمات عربية للغة APL تلف حزمة pomarkdown.",
+ "entry": "pomarkdown_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pomarkdown"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pomarkdown"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pomarkdown"
 }
