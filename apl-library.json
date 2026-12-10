@@ -3,7 +3,7 @@
  "package": "pomarkdown",
  "version": "1.0.0",
  "title": "مكتبة pomarkdown للغة APL",
- "description": "مكتبة pomarkdown للغة APL. كلمات عربية للغة APL تلف حزمة pomarkdown.",
+ "description": "أدوات مساعدة لملفات Markdown بأسماء عربية: الروابط والصور والتحويل.",
  "entry": "pomarkdown_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
